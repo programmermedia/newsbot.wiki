@@ -8,4 +8,4 @@ https://github.com/hkt999/newsbot/blob/main/main.go
 4. 翻譯成繁體中文 --> 
 5. 置換掉大陸用語 --> 連結社群網站 po 文
 
-黃凱澤 大概是這個流程，中間不要人介入
+大概是這個流程，中間不要人介入
